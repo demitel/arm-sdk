@@ -9,7 +9,7 @@ support multiple Linux distributions.
 
 arm-sdk is designed to be used interactively from a terminal, as well as
 from shell scripts. It requires the following packages to be installed, as well
-as [libdevuansdk dependencies](https://github.com/parazyd/libdevuansdk/blob/master/README.md#requirements):
+as [libdevuansdk dependencies](https://git.devuan.org/devuan-sdk/libdevuansdk/blob/master/README.md#requirements):
 
 
 ### Devuan
